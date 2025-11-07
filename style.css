@@ -1,0 +1,132 @@
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: #f4f4f4;
+}
+
+/* Header styling */
+header {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+}
+header h{
+    text-align: center;
+    color: white;
+}
+
+.profile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-right: 15px;
+}
+
+/* Navigation */
+nav ul {
+    
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main sections */
+main {
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #003366;
+}
+
+/* Schools grid */
+.schools-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.school {
+    background: rgb(124, 122, 122);
+    border: 1px solid #999191;
+    text-align: center;
+    padding: 10px;
+    color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.1);
+}
+
+/* Hobbies */
+#hobbies ul {
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: center;
+}
+#work p{
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    header {
+        font-size: 14px;
+    }
+    .photo {
+        width: 80px;
+        height: 80px;
+    }
+    .profile {
+        flex-direction: column;
+        align-items: center;
+    }
+    .photo {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    main {
+        padding: 10px;
+    }
+    h2 {
+        font-size: 18px;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
